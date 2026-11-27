@@ -1,0 +1,9 @@
+$ ./statimg test_imgs/dup_block.img
+SUPERBLOCK blocks=64 inodes=64 data_start=7 data_blocks=57
+ENTRY path=/a.txt inode=1 type=FILE size=1200 links=2 blocks=[8,10]
+ENTRY path=/docs inode=2 type=DIR size=128 links=2 blocks=[9]
+ENTRY path=/docs/a_link.txt inode=1 type=FILE size=1200 links=2 blocks=[8,10]
+ENTRY path=/docs/big.bin inode=3 type=FILE size=10240 links=1 blocks=[10,11,12,13,14,15,16,17,18,19,20] indirect=18
+ERROR duplicate_block block=10 first_inode=1 second_inode=3
+STATUS corrupt errors=1
+Exit status: 1

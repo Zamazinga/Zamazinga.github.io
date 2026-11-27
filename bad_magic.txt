@@ -1,0 +1,4 @@
+$ ./statimg test_imgs/bad_magic.img
+ERROR bad_superblock magic=0xdeadbeef
+STATUS corrupt errors=1
+Exit status: 1

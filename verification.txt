@@ -1,0 +1,15 @@
+Verified November 27, 2026
+$ make
+$ python3 tests/verify.py
+PASS clean.img: exit=0; STATUS clean; image unchanged
+PASS bad_magic.img: exit=1; STATUS corrupt errors=1; image unchanged
+PASS cycle.img: exit=1; STATUS corrupt errors=1; image unchanged
+PASS dir_links.img: exit=1; STATUS corrupt errors=2; image unchanged
+PASS dup_block.img: exit=1; STATUS corrupt errors=1; image unchanged
+PASS leak_block.img: exit=1; STATUS corrupt errors=1; image unchanged
+PASS orphan.img: exit=1; STATUS corrupt errors=2; image unchanged
+PASS unmarked_block.img: exit=1; STATUS corrupt errors=1; image unchanged
+PASS missing argument: exit=2; usage on stderr
+PASS missing image: exit=2; diagnostic on stderr
+PASS truncated image: exit=2; diagnostic on stderr
+11 checks passed (8 fixture cases + 3 input/error cases).
